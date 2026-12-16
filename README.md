@@ -7,3 +7,4 @@ Note
    -> .exe
    
 .apk file is there in actions tab
+.exe file is there in actions tab too
